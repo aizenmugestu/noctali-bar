@@ -1,7 +1,7 @@
-version=36
-taille=4959232
-sha256=a05584c1c5e37d08e01df6e5383b8d373c90d425626f6ef645cb4ad69114cd39
-fichier=Noctali-36.exe
-fr=Première mise à jour en direct
-en=First live update
-sig=c96c29e48925b620bfa41ed5fb83c1e98db4915e659d395604cc5267a30da257df4a972d9fc5f1670cf873e371a0baf20ccff4fcece1918d80450856fa8b1890
+version=39
+taille=4968448
+sha256=1ed6424110f2ec487d4fb539a1126c95dc84dfd787d693b03140af370d232946
+fichier=Noctali-39.exe
+fr=Barre du haut et fonds d'écran corrigés
+en=Top bar and wallpaper fixes
+sig=95bf02c5ea77b515a134f57ac086b52b341629fe63a14ec4a3eedefd4f08ab69a615f474a39929ca4b167d2c61365b7690a01224d8870f5f4e51ab3c51441787
