@@ -1,7 +1,7 @@
-version=35
+version=36
 taille=4959232
-sha256=4e21f30b759b36557228e4508a863446b822e4bf7ae0513c12bda383b8ea161d
-fichier=Noctali-35.exe
-fr=Fonds d’écran, widgets et alignement
-en=Wallpapers, widgets and guides
-sig=43d82b0cdb115fcb5a693450eadf3c648df713a603e834a2171528b08e05d183b2cfcd01879604dc43389466eb3528d7cd270cdbce5c24432ca968f7bf2cd359
+sha256=a05584c1c5e37d08e01df6e5383b8d373c90d425626f6ef645cb4ad69114cd39
+fichier=Noctali-36.exe
+fr=Première mise à jour en direct
+en=First live update
+sig=c96c29e48925b620bfa41ed5fb83c1e98db4915e659d395604cc5267a30da257df4a972d9fc5f1670cf873e371a0baf20ccff4fcece1918d80450856fa8b1890
