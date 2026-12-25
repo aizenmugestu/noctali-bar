@@ -1,0 +1,7 @@
+version=35
+taille=4959232
+sha256=4e21f30b759b36557228e4508a863446b822e4bf7ae0513c12bda383b8ea161d
+fichier=Noctali-35.exe
+fr=Fonds d’écran, widgets et alignement
+en=Wallpapers, widgets and guides
+sig=43d82b0cdb115fcb5a693450eadf3c648df713a603e834a2171528b08e05d183b2cfcd01879604dc43389466eb3528d7cd270cdbce5c24432ca968f7bf2cd359
