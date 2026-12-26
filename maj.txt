@@ -1,7 +1,7 @@
-version=40
-taille=5005312
-sha256=5638fd79e28dfc5986aee7e5c170f22ee4c1d73116cc35f0d881db808958be15
-fichier=Noctali-40.exe
-fr=Dossier d'applis en grand, maj plus rapides
-en=Bigger app folder, faster updates
-sig=249dbe8940e1a3d3a1d21b164caae0ede343c4815f7089cd62ae8ae2889a8e5bb474031f3e18873faf56f2e1246f6fdae3ec775e2159f2478a6c156601b19df7
+version=42
+taille=5075968
+sha256=e40d969cc8bf61856c5f1a91a21d8952b8c00cb191ef0459cdced710a815fd0a
+fichier=Noctali-42.exe
+fr=dossiers d’applis : clic droit, tri, covers, icônes qui quittent le bureau. Plus de jeux trouvés et bug du menu corrigé
+en=app folders: right-click, sorting, covers, icons leave the desktop. More games found and menu bug fixed
+sig=9ab13279b5f3ea8cc294ee86bc6bffd3f0cb4b7faf3d4280e74fee3cbfdf61435c4d6c54cdea98b55a4f5d06acc4fc96d0da3edb5ac43ad5223167630bf2a64e
