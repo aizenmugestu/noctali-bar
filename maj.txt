@@ -1,7 +1,7 @@
-version=44
-taille=9016320
-sha256=b1d56d4e2e6f861b0fe3f707eb76b3514076a2eed1214578fecc475044137019
-fichier=Noctali-44.exe
-fr=volume dans l’île, fonds Pinterest nets, aide et tutos
-en=volume in the island, sharp Pinterest wallpapers, help and guides
-sig=c4f823f172fc6a482d9a037fe622434671627ed77ef0ce72e4a7b60729484fc1c67606eae12ae94052ee6828014274e60f551c2b46d0a9acfb337da600d34b51
+version=45
+taille=9038848
+sha256=f18607ab4a14d237d1d73bdbcecee30c7d8e83cc3590def32e50641c64ccc976
+fichier=Noctali-45.exe
+fr=menu plus simple, un petit tuto sur chaque chose
+en=simpler menu, a quick tip on each feature
+sig=c18ef3bfac33ca50802db4f227f65323ce2dbcb881d4efae023a66f95acd6d6d9885b3454d19fcecdbd3c99e27d74220f6fb206cda55dde95b3972799954414d
