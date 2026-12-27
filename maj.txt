@@ -1,7 +1,7 @@
-version=45
-taille=9038848
-sha256=f18607ab4a14d237d1d73bdbcecee30c7d8e83cc3590def32e50641c64ccc976
-fichier=Noctali-45.exe
-fr=menu plus simple, un petit tuto sur chaque chose
-en=simpler menu, a quick tip on each feature
-sig=c18ef3bfac33ca50802db4f227f65323ce2dbcb881d4efae023a66f95acd6d6d9885b3454d19fcecdbd3c99e27d74220f6fb206cda55dde95b3972799954414d
+version=46
+taille=9123328
+sha256=e443425a586432e5be16c6a7e30bd2a59f5aa02cf6fd9e4e7ce52c97d5a042ed
+fichier=Noctali-46.exe
+fr=fonds d’écran animés avec un GIF, GIF plus nets
+en=animated GIF wallpapers, sharper GIFs
+sig=6de2bdab7b57267b38c247f51d22b5404213b0fdcba1c97977ec196e17f1c6d15bf6109ccc0eb9a44699fa9310fea0fb72de9d36b7b23b814b901d9e70db4bb9
