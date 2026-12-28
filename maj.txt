@@ -1,7 +1,7 @@
-version=47
-taille=9212928
-sha256=10507d7c676523f8df6dfb9a7ed46810a5b283f0d9649de10bde44b46adb044e
-fichier=Noctali-47.exe
-fr=Fenêtres animées, nouvel aperçu, GIF à cadrer, démarrage plus rapide
-en=Animated windows, new previews, crop your GIF, faster startup
-sig=55d94db2a9c9b2c6be622619bb3189455f965870701edbde38e005ec77252f3d50ea90121bf818be380c38ceddeef704c949dbecd572314178b8f5058556c34e
+version=48
+taille=9299456
+sha256=187c079fff907a4ec30023914248b02f0fe90330a71bd776a45cd0777cdd4457
+fichier=Noctali-48.exe
+fr=Nouveau menu, mode jeu, écran d'accueil, volume lié à Spotify, moins de processeur
+en=New menu, game mode, welcome screen, volume linked to Spotify, less CPU
+sig=d28e359ecf6e3e320a79285a8a4fe27e259c2ab54ed9d9341c9d691444cba93a831b0c8f2142daf480c7f4b712451ddd045b8d582e48ba1fcfb26efcd4acdccf
