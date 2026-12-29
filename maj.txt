@@ -1,7 +1,7 @@
-version=50
-taille=9331200
-sha256=be8ac61d20b89b66cbbd6e034a848e28b5d1c5ecd6df764ef2d29a4175d71ad4
-fichier=Noctali-50.exe
-fr=Bouton RAM animé, widget sous le GIF, fini la bande de l'ancien fond
-en=Animated RAM button, widget under your GIF, stale wallpaper strip fixed
-sig=4416924671cb2da96a39cdd4ef6b42479bf689493621e891825f5fd2426b3e3f95143fcac7a9a03878788c34d8f16916f29d2174b397a56365906c2d6bb28315
+version=51
+taille=9389568
+sha256=b4024b9e471fb9cd563fd918fd1bffe7d047f56262899da1440b07c13578e932
+fichier=Noctali-51.exe
+fr=Clique sur la date : tes notifications et un calendrier. Les jeux en fenêtre ont tout l’écran, un clic sur la pochette ouvre Spotify, les paroles marchent aussi dans le navigateur
+en=Click the date for your notifications and a calendar. Windowed games get the whole screen, click the cover to open Spotify, lyrics now work in the browser too
+sig=a6b6a10d98dbd3f2d904baebc303b6810b6303b7fab4d6decacdaac168d503ebfa2c70367770c6b10ffc6efa37b183400c4dec37cf690054072bc064240521e6
