@@ -1,7 +1,7 @@
-version=49
-taille=9309696
-sha256=4c5ff181231a232cf53e97f7667877b187c2be7b63a6273a130db5ba9e678209
-fichier=Noctali-49.exe
-fr=Noms d'applis lisibles, GIF du menu à rogner, cercle de couleur de retour
-en=Clean app names, crop your menu GIF, color ring is back
-sig=fc1d9eec10499a2a50da15fe690da6d75c3c9fde14c6d26f2c85eb0771fdc5903aed4dbc2fe93b2ede17ff208774989ba1b35e8b260d3fc74823ea6bfa62861e
+version=50
+taille=9331200
+sha256=be8ac61d20b89b66cbbd6e034a848e28b5d1c5ecd6df764ef2d29a4175d71ad4
+fichier=Noctali-50.exe
+fr=Bouton RAM animé, widget sous le GIF, fini la bande de l'ancien fond
+en=Animated RAM button, widget under your GIF, stale wallpaper strip fixed
+sig=4416924671cb2da96a39cdd4ef6b42479bf689493621e891825f5fd2426b3e3f95143fcac7a9a03878788c34d8f16916f29d2174b397a56365906c2d6bb28315
