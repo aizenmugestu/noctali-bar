@@ -1,7 +1,8 @@
-version=51
-taille=9389568
-sha256=b4024b9e471fb9cd563fd918fd1bffe7d047f56262899da1440b07c13578e932
-fichier=Noctali-51.exe
-fr=Clique sur la date : tes notifications et un calendrier. Les jeux en fenêtre ont tout l’écran, un clic sur la pochette ouvre Spotify, les paroles marchent aussi dans le navigateur
-en=Click the date for your notifications and a calendar. Windowed games get the whole screen, click the cover to open Spotify, lyrics now work in the browser too
-sig=a6b6a10d98dbd3f2d904baebc303b6810b6303b7fab4d6decacdaac168d503ebfa2c70367770c6b10ffc6efa37b183400c4dec37cf690054072bc064240521e6
+version=52
+taille=9549824
+sha256=96bb08535f747dd2f221784db623d348e7f8e6d61ca1b448d5a08ade08c6d123
+fichier=Noctali-52.exe
+fr=Barre sur tes autres écrans, panneau de départ, aperçu de Noctali Pro
+en=Bar on your other screens, start panel, preview of Noctali Pro
+serveur=noctali-bar.nctzpl.workers.dev
+sig=d3e7ee09880c552945256f6af7816639276df3b3d3a27e1635572852207b9e8d7fc52fd56de5a6291ebdabd9628a11f063905da4aaf881d9b2ab786504ef804b
