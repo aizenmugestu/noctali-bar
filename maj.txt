@@ -1,9 +1,9 @@
-version=55
-taille=9594880
-sha256=e22b7c61c904ee07f125645916295319eabf1c7f157b9afd36b4e6f302d1ec99
-fichier=Noctali-55.exe
-fr=Le démarrage avec Windows remarche si tu as déplacé le dossier, widgets à la taille que tu veux
-en=Starting with Windows works again if you moved the folder, widgets at any size
+version=56
+taille=9607680
+sha256=4c6b8c190e75189e4a3806e263dc9d454245c7e63c6d49df14e460b295c0997f
+fichier=Noctali-56.exe
+fr=La barre ne se fige plus avec Windows et se répare seule, gestes du pavé tactile corrigés
+en=The bar no longer freezes with Windows and repairs itself, touchpad gestures fixed
 serveur=noctali-bar.nctzpl.workers.dev
 achat=https://noctali-bar.nctzpl.workers.dev/buy
-sig=801c1bb2f32fa221e97e347e9e41079908563363e7b38cd550c830a4ac5bb471fb6def6ddef5e97c67ebcf2bcd94b0c9efb20269c3fe815bb0325e58d4a8c338
+sig=35b91887693dd095fbb4ff729275b7210405ed20d0ad68b0f4272e0f9f1e01b22c5f0f658348282328a8a6ab931659751b288be30f1b3f7f59b149dfe2319621
