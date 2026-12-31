@@ -1,8 +1,9 @@
-version=52
-taille=9549824
-sha256=96bb08535f747dd2f221784db623d348e7f8e6d61ca1b448d5a08ade08c6d123
-fichier=Noctali-52.exe
-fr=Barre sur tes autres écrans, panneau de départ, aperçu de Noctali Pro
-en=Bar on your other screens, start panel, preview of Noctali Pro
+version=55
+taille=9594880
+sha256=e22b7c61c904ee07f125645916295319eabf1c7f157b9afd36b4e6f302d1ec99
+fichier=Noctali-55.exe
+fr=Le démarrage avec Windows remarche si tu as déplacé le dossier, widgets à la taille que tu veux
+en=Starting with Windows works again if you moved the folder, widgets at any size
 serveur=noctali-bar.nctzpl.workers.dev
-sig=d3e7ee09880c552945256f6af7816639276df3b3d3a27e1635572852207b9e8d7fc52fd56de5a6291ebdabd9628a11f063905da4aaf881d9b2ab786504ef804b
+achat=https://noctali-bar.nctzpl.workers.dev/buy
+sig=801c1bb2f32fa221e97e347e9e41079908563363e7b38cd550c830a4ac5bb471fb6def6ddef5e97c67ebcf2bcd94b0c9efb20269c3fe815bb0325e58d4a8c338
