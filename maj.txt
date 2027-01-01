@@ -1,9 +1,9 @@
-version=57
-taille=9713152
-sha256=c38a848d984a77eb9d85a4173b6e9a3e12f63b35c61648813f666b6a66de0d65
-fichier=Noctali-57.exe
-fr=Une nouvelle île au choix, un guide complet et des corrections
-en=A new island to choose, a full guide and fixes
+version=58
+taille=9936896
+sha256=735d21ea4a95b8304354bb4febc4e659ed5f0cd964306904587d977b75ae24da
+fichier=Noctali-58.exe
+fr=Noctali sur ton téléphone, la corbeille dans la barre, une page Réglages et plus
+en=Noctali on your phone, the Recycle Bin in the bar, a Settings page and more
 serveur=noctali-bar.nctzpl.workers.dev
 achat=https://noctali-bar.nctzpl.workers.dev/buy
-sig=16e8b6482302ff8cccca89e0cff6c52b00c20d488bd3487dfeddd49d6f9b7bdbdc59883b9a0793881ba5a170da971b15a7a23fd1fbe17dd4e99086e183d77c81
+sig=416f5ff3258fe2a3bf89e5b1e6abe2c83941b4f233d63ab581dde4679881ed18a3d8cecd4d543ea6a27202e1193674d8777f768575eab42cef15b14a163adcea
