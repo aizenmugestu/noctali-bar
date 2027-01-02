@@ -1,9 +1,9 @@
-version=60
-taille=9957888
-sha256=1abdf2815857b15e3e8be7291f27764b7944397b34c8f1d19f5e7aabdd62f7ad
-fichier=Noctali-60.exe
-fr=Démarrage plus fluide, images en fond gratuites et bugs corrigés
-en=Smoother setup, free picture wallpapers and bug fixes
+version=61
+taille=9957376
+sha256=8a97e1679aa776b0b51293c26a0a330a61ca17ba0aec1e8116802ac7583b8877
+fichier=Noctali-61.exe
+fr=Quelques bugs corrigés
+en=A few bug fixes
 serveur=noctali-bar.nctzpl.workers.dev
 achat=https://noctali-bar.nctzpl.workers.dev/buy
-sig=8d12b5f610f7533f74a4cfeb5cb888da1ad82bd7b071325b78325eeed1b2df3f237e62ef3bc95d7004f3c5bf38b75bcd37b9ac215359157ec3fa8e51dd666eb5
+sig=eb264be17518e3f18b67216b6e1a86baac909712d4e37a0d13d15a370aa48210427bc5b4c35e46c0d55a8cf9a4c7b1a2cddbc2976d3e570f1bf827512adbdc12
