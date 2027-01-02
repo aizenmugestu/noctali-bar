@@ -1,9 +1,9 @@
-version=58
-taille=9936896
-sha256=735d21ea4a95b8304354bb4febc4e659ed5f0cd964306904587d977b75ae24da
-fichier=Noctali-58.exe
-fr=Noctali sur ton téléphone, la corbeille dans la barre, une page Réglages et plus
-en=Noctali on your phone, the Recycle Bin in the bar, a Settings page and more
+version=59
+taille=9948672
+sha256=c3968dc4102e037058b0cf92a5611bc8136a1c32b34cc513b70887f889392031
+fichier=Noctali-59.exe
+fr=Démarrage plus fluide, images en fond gratuites et bugs corrigés
+en=Smoother setup, free picture wallpapers and bug fixes
 serveur=noctali-bar.nctzpl.workers.dev
 achat=https://noctali-bar.nctzpl.workers.dev/buy
-sig=416f5ff3258fe2a3bf89e5b1e6abe2c83941b4f233d63ab581dde4679881ed18a3d8cecd4d543ea6a27202e1193674d8777f768575eab42cef15b14a163adcea
+sig=470370a8c3bcba27bb7f2a035bfa547947fdb5a6aeb9d0b91bc5c168dac854bb549f7b1797f66c8dcd464e7f972d9c003556b6994b5a84fa1d9127ef1a623dbe
